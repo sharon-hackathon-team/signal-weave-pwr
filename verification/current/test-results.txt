@@ -1,0 +1,28 @@
+Reference route length 4, ambiguous steps 1, delayed dead-end up to 0 additional sends
+Reference route length 8, ambiguous steps 2, delayed dead-end up to 3 additional sends
+Reference route length 10, ambiguous steps 3, delayed dead-end up to 3 additional sends
+✔ unique ordered solution reaches both targets: One signal, two destinations (3.257931ms)
+✔ unique ordered solution reaches both targets: The repeated pulse (0.523289ms)
+✔ unique ordered solution reaches both targets: The crossed messages (0.451891ms)
+✔ wrong receiver jams without consuming and prevents further sends (0.487395ms)
+✔ matching first send can dead-end, and Undo recovers (0.22561ms)
+✔ empty receiver gives concrete reason; restart empties history (0.310848ms)
+✔ invalid lane and undo without history do not mutate state (0.303117ms)
+✔ first paint, dead-end recovery, jam recovery, completion and transition (2.466748ms)
+✔ static accessibility hooks and motion settings exist (0.950303ms)
+✔ two delayed dead ends retain different factual histories; jam and undo do not add false sends (3.836694ms)
+✔ actual engine matches independent path oracle for every legal prefix (4.369296ms)
+✔ actual engine: first move A is legal but dead-ends; undo jam then undo send; recover to win and clear win (0.55085ms)
+✔ actual UI module: named text packet, live status, keyboard, rewind and success clear (6.406887ms)
+✔ both later levels have a delayed tempting branch, not forced matching (0.690391ms)
+✔ shows why a syntactically legal first move can be non-winning (2.943296ms)
+✔ discards invalid and out of bounds routes (0.354034ms)
+✔ does not mistake harmless symmetry for a trap (0.193291ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 145.113241

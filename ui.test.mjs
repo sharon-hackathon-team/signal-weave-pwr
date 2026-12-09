@@ -41,3 +41,19 @@ test('static accessibility hooks and motion settings exist',()=>{
  assert.match(css,/min-height:44px/);
  assert.match(css,/@media\(prefers-reduced-motion:no-preference\)/);
 });
+test('two delayed dead ends retain different factual histories; jam and undo do not add false sends',()=>{
+ key('r');
+ for(const k of 'babba')key(k);
+ const snapshot=()=>get('trail').children.map(n=>n.textContent);
+ const first=snapshot();
+ assert.equal(first.length,5);
+ assert.match(first[2],/→ B \(both matched\)/);
+ assert.match(get('status').textContent,/Neither receiver/);
+ key('a');assert.deepEqual(snapshot(),first);
+ key('z');assert.deepEqual(snapshot(),first);
+ key('z');assert.deepEqual(snapshot(),first.slice(0,4));
+ key('r');assert.deepEqual(snapshot(),[]);
+ for(const k of 'bbaba')key(k);
+ assert.notDeepEqual(snapshot(),first);
+ assert.match(get('status').textContent,/Neither receiver/);
+});

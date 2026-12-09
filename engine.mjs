@@ -29,6 +29,14 @@ export function session(l) {
   return {
     get state(){return state;},
     get canUndo(){return history.length>0;},
+    get trail(){
+      return history.flatMap((pre,i)=>{
+        const post=history[i+1]??state;
+        if(pre.a===post.a && pre.b===post.b)return [];
+        const packet=l.queue[pre.a+pre.b];
+        return [{lane:post.a>pre.a?'A':'B',packet,choice:l.A[pre.a]===packet && l.B[pre.b]===packet}];
+      });
+    },
     send(lane){const next=route(l,state,lane);if(next!==state){history.push(state);state=next;}return state;},
     undo(){if(history.length)state=history.pop();return state;},
     restart(){history.length=0;state=start();return state;}

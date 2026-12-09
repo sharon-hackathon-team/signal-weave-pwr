@@ -2,13 +2,18 @@
 <body><main>
 <header><p class="serial">SIGNAL OPERATIONS / 01</p><h1>Signal <em>Weave</em></h1><p>One stream. Two exact messages. Look ahead before you send.</p></header>
 <section id="desk" aria-labelledby="title" aria-describedby="shortcuts" class="desk" tabindex="0"><p id="level" class="serial"></p><h2 id="title"></h2>
-<div class="stream"><h3>Incoming packets</h3><p id="position"></p><ol id="queue" class="packets"></ol></div>
-<div class="lanes" aria-label="Receiver message targets">
-<section aria-labelledby="heading-a"><h3 id="heading-a">Receiver A</h3><ol id="lane-a" class="packets"></ol><button id="a" type="button" aria-describedby="next-a">Send to A <kbd>A</kbd></button><p id="next-a" class="tip"></p></section>
-<section aria-labelledby="heading-b"><h3 id="heading-b">Receiver B</h3><ol id="lane-b" class="packets"></ol><button id="b" type="button" aria-describedby="next-b">Send to B <kbd>B</kbd></button><p id="next-b" class="tip"></p></section>
+<div class="routing-actions" aria-label="Route the next packet">
+<div><button id="a" type="button" aria-describedby="next-a">Send to A <kbd>A</kbd></button><p id="next-a" class="tip"></p></div>
+<div><button id="b" type="button" aria-describedby="next-b">Send to B <kbd>B</kbd></button><p id="next-b" class="tip"></p></div>
 </div>
 <p id="status" role="status" aria-atomic="true">Loading the routing desk…</p>
 <div class="controls"><button id="undo" type="button">Undo <kbd>Z</kbd></button><button id="restart" type="button">Restart <kbd>R</kbd></button><button id="next" type="button" hidden>Next puzzle</button></div>
+<div class="stream"><h3>Incoming packets</h3><p id="position"></p><ol id="queue" class="packets"></ol></div>
+<div class="lanes" aria-label="Receiver message targets">
+<section aria-labelledby="heading-a"><h3 id="heading-a">Receiver A</h3><ol id="lane-a" class="packets"></ol></section>
+<section aria-labelledby="heading-b"><h3 id="heading-b">Receiver B</h3><ol id="lane-b" class="packets"></ol></section>
+</div>
+<section class="trail" aria-labelledby="trail-title"><h3 id="trail-title">Send history</h3><p id="trail-note" class="tip"></p><ol id="trail"></ol></section>
 <p id="shortcuts" class="tip">A/B, Z and R shortcuts work only while focus is inside this routing desk. Send only the first incoming packet. Each receiver reads its target from left to right. A mismatch jams the routing desk but never consumes the packet. Undo a jam, or backtrack an earlier send.</p>
 </section>
 </main></body></html>

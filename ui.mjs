@@ -15,7 +15,7 @@ function render(message=''){
   const l=levels[n],{a,b,jam}=game.state,progress=a+b,finished=complete(l,game.state);
   get('level').textContent='PUZZLE '+(n+1)+' / '+levels.length;get('title').textContent=l.title;
   const incoming=l.queue.slice(progress);
-  get('position').textContent=incoming?'Next: '+name(incoming[0])+' · '+incoming.length+' remaining':'All packets received';
+  get('position').textContent=incoming.length?'Next: '+name(incoming[0])+' · '+incoming.length+' remaining':'All packets received';
   get('queue').replaceChildren(...[...incoming].map((x,i)=>tile(x,i?'':'active')));
   for(const [letter,count] of [['A',a],['B',b]]){
     const id=letter.toLowerCase(),target=l[letter];
@@ -23,6 +23,13 @@ function render(message=''){
     get('next-'+id).textContent=target[count]?'Next in '+letter+': '+name(target[count]):'Receiver '+letter+' complete';
     get(id).setAttribute('aria-disabled',String(!!jam||finished));
   }
+  const trail=game.trail;
+  get('trail-note').textContent=trail.length?'Both matched means either receiver could take that packet at the time.':'No packets sent yet.';
+  get('trail').replaceChildren(...trail.map(({lane,packet,choice})=>{
+    const entry=document.createElement('li');
+    entry.textContent=name(packet)+' → '+lane+(choice?' (both matched)':'');
+    return entry;
+  }));
   get('undo').setAttribute('aria-disabled',String(!game.canUndo));
   get('restart').setAttribute('aria-disabled','false');
   get('next').hidden=!finished||n===levels.length-1;
