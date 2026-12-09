@@ -1,0 +1,15 @@
+✔ actual engine matches independent path oracle for every legal prefix (3.808539ms)
+✔ actual engine: first move A is legal but dead-ends; undo jam then undo send; recover to win and clear win (0.557069ms)
+✔ actual UI module: named text packet, live status, keyboard, rewind and success clear (7.065808ms)
+✔ both later levels have a delayed tempting branch, not forced matching (0.780696ms)
+✔ shows why a syntactically legal first move can be non-winning (1.993635ms)
+✔ discards invalid and out of bounds routes (0.202615ms)
+✔ does not mistake harmless symmetry for a trap (0.201885ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 103.63313

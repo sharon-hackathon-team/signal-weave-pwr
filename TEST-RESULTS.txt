@@ -1,0 +1,20 @@
+Reference route length 4, ambiguous steps 1, delayed dead-end up to 0 additional sends
+Reference route length 8, ambiguous steps 2, delayed dead-end up to 3 additional sends
+Reference route length 10, ambiguous steps 3, delayed dead-end up to 3 additional sends
+✔ unique ordered solution reaches both targets: One signal, two destinations (3.474246ms)
+✔ unique ordered solution reaches both targets: The repeated pulse (0.399652ms)
+✔ unique ordered solution reaches both targets: The crossed messages (0.619223ms)
+✔ wrong receiver jams without consuming and prevents further sends (0.546804ms)
+✔ matching first send can dead-end, and Undo recovers (0.246211ms)
+✔ empty receiver gives concrete reason; restart empties history (0.213582ms)
+✔ invalid lane and undo without history do not mutate state (0.292351ms)
+✔ first paint, dead-end recovery, jam recovery, completion and transition (2.218974ms)
+✔ static accessibility hooks and motion settings exist (0.579333ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 150.255487

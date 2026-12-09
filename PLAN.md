@@ -1,0 +1,8 @@
+# Signal Weave | private first playable
+**Player promise:** Route one fixed incoming packet stream into two exact messages. When both receivers want the same packet, watch what follows rather than picking blindly. Mismatch jams the desk without consuming a packet; Undo works on both jams and earlier legal moves.
+
+**Acceptance:** First screen shows the incoming head, both target orders, and obvious actions. Colors accompany names and glyphs. Three original increasingly longer puzzles have independently checked unique solutions and at least one locally legal ambiguous choice. Tab/Enter works on buttons; A/B to route, Z to undo and R to restart only apply while focus is inside the labeled routing desk. Later puzzles have alternative legal routes that defer failure by at least two sends; semantic lists, status, and non-color markings carry state. No runtime dependencies, APIs, permissions, accounts, purchases, leaderboard, or assets.
+
+**Next before claiming fit:** An independent reviewer must actually play all puzzles in a real browser, test keyboard-only and 320px layouts including focus when jammed/won, and report whether the meaningful branch and escalating difficulty are fun. Native entry/hosting/watch path remains separate. The current test is an engine + minimal DOM test, not a screen-reader or browser claim.
+
+**Provenance:** Created from empty files Dec 9 UTC; all production code written by an AI agent in the event window supplied by the coordinator. No reused project code, UI, assets, media, or puzzle cases. Original production files: index.html, style.css, engine.mjs, ui.mjs. Verification only: engine.test.mjs, ui.test.mjs. No repository publication, registration, file upload or media capture.

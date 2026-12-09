@@ -1,0 +1,30 @@
+Reference route length 4, ambiguous steps 1, delayed dead-end up to 0 additional sends
+Reference route length 8, ambiguous steps 2, delayed dead-end up to 3 additional sends
+Reference route length 10, ambiguous steps 3, delayed dead-end up to 3 additional sends
+✔ unique ordered solution reaches both targets: One signal, two destinations (3.233603ms)
+✔ unique ordered solution reaches both targets: The repeated pulse (0.273823ms)
+✔ unique ordered solution reaches both targets: The crossed messages (0.207673ms)
+✔ wrong receiver jams without consuming and prevents further sends (0.415216ms)
+✔ matching first send can dead-end, and Undo recovers (0.125359ms)
+✔ empty receiver gives concrete reason; restart empties history (0.13318ms)
+✔ invalid lane and undo without history do not mutate state (0.113522ms)
+✔ first paint, dead-end recovery, jam recovery, completion and transition (2.9194ms)
+✔ static accessibility hooks and motion settings exist (0.732013ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 165.553818
+ℹ start of coverage report
+ℹ -----------------------------------------------------------
+ℹ file       | line % | branch % | funcs % | uncovered lines
+ℹ -----------------------------------------------------------
+ℹ engine.mjs | 100.00 |   100.00 |  100.00 | 
+ℹ ui.mjs     | 100.00 |    93.33 |   92.31 | 
+ℹ -----------------------------------------------------------
+ℹ all files  | 100.00 |    95.56 |   95.83 | 
+ℹ -----------------------------------------------------------
+ℹ end of coverage report
