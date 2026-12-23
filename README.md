@@ -6,6 +6,9 @@ From this directory run `python3 -m http.server 8000 --bind 127.0.0.1`, then ope
 
 Use Tab and Enter on the controls, or A/B to send, Z to undo and R to restart while focus is inside the desk. A jam preserves the pending packet. Send history shows actual sends, including positions where both receivers matched. It does not reveal the solution.
 
+## Package contents
+Signal-Weave-playable.zip contains only the four runtime files (index.html, style.css, engine.mjs and ui.mjs) and this README. The Run instructions above work from the unpacked playable ZIP. The verification commands and document links below apply only to the full source repository reconstructed from Signal-Weave-private.bundle, which preserves the original three December 9 development commits and the verification evidence. A runnable local archive is not proof of public guest access or a filed entry.
+
 ## Verify
 `node --test engine.test.mjs ui.test.mjs verification/current/actual.test.mjs verification/current/weave-oracle.test.cjs`
 `node --test --experimental-test-coverage engine.test.mjs ui.test.mjs`
